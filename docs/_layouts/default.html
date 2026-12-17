@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ page.title | escape }} · {{ site.title | escape }}</title><meta name="description" content="{{ page.description | default: site.description | escape }}"><link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}"></head>
+<body><a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top"><div class="top-inner"><a class="brand" href="{{ '/' | relative_url }}"><span class="mark" aria-hidden="true">M</span><span>MDA como Plataforma<small>Proposta técnica · documento vivo</small></span></a><span class="version">v0.1.0 · Em elaboração</span></div></header>
+<div class="shell"><nav class="sidebar" aria-label="Navegação principal"><p class="nav-label">O PROJETO</p>
+{% assign urls = '/|/apresentacao.html|/projeto/|/projeto/01-diagnostico.html|/projeto/02-fundamentacao.html|/projeto/03-visao-de-futuro.html|/projeto/04-governanca.html|/projeto/05-implementacao.html|/projeto/06-beneficios.html' | split: '|' %}
+{% assign labels = 'Visão geral|Apresentação executiva|Documento vivo|01 · Diagnóstico|02 · Fundamentação|03 · Visão de futuro|04 · Governança|05 · Implementação|06 · Benefícios' | split: '|' %}
+{% for url in urls %}<a href="{{ url | relative_url }}" {% if page.url == url or page.url == '/index.html' and url == '/' %}aria-current="page"{% endif %}>{{ labels[forloop.index0] }}</a>{% endfor %}
+<p class="nav-label">CONHECIMENTO E GOVERNO ABERTO</p>
+<a href="{{ '/referencias/' | relative_url }}" {% if page.url contains '/referencias/' %}aria-current="page"{% endif %}>Referências</a><a href="{{ '/evidencias/' | relative_url }}" {% if page.url contains '/evidencias/' %}aria-current="page"{% endif %}>Evidências e documentos</a><a href="{{ '/decisoes/' | relative_url }}" {% if page.url contains '/decisoes/' %}aria-current="page"{% endif %}>Registro de decisões</a>
+</nav><main id="conteudo"><div class="notice">Minuta para discussão. Não representa posicionamento oficial do MDA.</div><h1>{{ page.title | escape }}</h1>{% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}{{ content }}</main></div>
+<footer><span>MDA como Plataforma · Documento vivo · 17/12/2026</span><span>Transparência responsável · Colaboração · Rastreabilidade</span></footer></body></html>

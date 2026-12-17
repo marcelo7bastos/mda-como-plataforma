@@ -1,0 +1,12 @@
+title: MDA como Plataforma
+description: Infraestrutura Estratégica de Dados e Ecossistema de Inovação
+lang: pt-BR
+encoding: utf-8
+markdown: kramdown
+kramdown:
+  input: GFM
+  parse_block_html: true
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
