@@ -65,3 +65,8 @@ Não confunda decisão editorial aceita em PR com decisão administrativa. Não 
 ## Definição de pronto
 
 Conteúdo rastreável e claro; alteração mínima; links e metadados consistentes; nenhuma exposição indevida; revisão humana pendente ou registrada; limitações explicitadas. Em caso de conflito entre rapidez e segurança, prevalece a proteção das informações e a autorização institucional.
+
+
+## Consulta à base de conhecimento documental
+
+Antes de pesquisar, redigir ou propor decisões, leia `docs/referencias/MAPA_CONHECIMENTO.md`. Escolha o tema, leia os fichamentos pertinentes e consulte o original para artigos, números, citações e vigência. Não carregue toda a biblioteca indiscriminadamente. Fichamentos são guias, não pareceres nem substitutos das fontes. Se acrescentar referência, use o modelo, ID estável, fonte, data, localização e situação de coleta; atualize mapa e catálogo. Preserve cópias permitidas fora de `/docs` quando forem HTML bruto. Confira `fontes/legislacao/inventario-coleta.json` se existir; uma URL ou ficha não é prova de download. O Decreto 10.046/2019 é histórico, revogado pelo Decreto 13.201/2026. Não invente vigência, conteúdo, resultados ou autorizações.

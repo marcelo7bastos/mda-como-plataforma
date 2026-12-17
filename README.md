@@ -2,7 +2,7 @@
 
 **Infraestrutura Estratégica de Dados e Ecossistema de Inovação**
 
-Versão inicial **0.1.0** · 17/12/2026 · proposta técnica em elaboração, sem aprovação institucional.
+Versão **0.2.0** · 17/12/2026 · proposta técnica em elaboração, sem aprovação institucional.
 
 > Este repositório é um ambiente de construção colaborativa de uma proposta. Não representa posicionamento oficial do Ministério do Desenvolvimento Agrário e Agricultura Familiar (MDA). Publique somente materiais cuja divulgação seja permitida e autorizada, quando necessário.
 
@@ -222,3 +222,8 @@ Os marcos não são compromissos de execução ministerial. Não há prazos, cus
 - [ ] A decisão relevante tem registro próprio e a apresentação foi atualizada se afetada.
 
 **Situação da v0.1:** estrutura inicial, não projeto aprovado. Não houve verificação dos contratos, inventário completo, homologação do deploy ou autorização de divulgação.
+
+
+## Base de conhecimento documental (v0.2)
+
+Comece pelo [Mapa de Conhecimento](docs/referencias/MAPA_CONHECIMENTO.md), consulte o [catálogo normativo](docs/referencias/legislacao/index.md) e leia os fichamentos breves. Para fundamentar afirmações, confira a fonte original e a vigência. Acrescente novas fontes usando o [modelo](docs/referencias/modelo-fichamento.md), atualize o mapa e preserve uma única cópia por documento quando permitido. Os HTMLs originais ficam em `fontes/legislacao/` fora do site; o script `python scripts/coletar_legislacao.py` recupera fontes oficiais em ambiente com internet, registra integridade e não publica automaticamente. Revise a coleta antes de commit. Não confunda fichas, URLs localizadas e cópias efetivamente recuperadas.

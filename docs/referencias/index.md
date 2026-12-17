@@ -4,6 +4,15 @@ description: Fontes externas, rastreabilidade e lacunas de pesquisa.
 layout: default
 ---
 
+## Base de conhecimento
+
+- [Mapa de Conhecimento — consulta por tema](MAPA_CONHECIMENTO.md)
+- [Legislação — 27 fichamentos](legislacao/index.md)
+- [Modelo para novas fichas](modelo-fichamento.md)
+- [Originais e inventário de coleta](https://github.com/marcelo7bastos/mda-como-plataforma/tree/main/fontes/legislacao)
+
+A biblioteca separa ficha, fonte oficial e cópia preservada. Os originais ainda precisam de coleta e conferência.
+
 ## Catálogo inicial
 
 As fontes abaixo sustentam o roteiro de pesquisa, não constituem parecer jurídico. As referências normativas deverão ser conferidas quanto à vigência, conteúdo e aplicabilidade antes de citação de dispositivos.
