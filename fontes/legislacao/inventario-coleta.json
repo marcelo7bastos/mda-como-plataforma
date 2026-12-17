@@ -1,0 +1,243 @@
+[
+  {
+    "id": "REF-LEG-001",
+    "arquivo": "decreto-11396-2023-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11396.htm",
+    "bytes": 2161404,
+    "sha256": "b021534ff3f014c3d07182220282ec56c2b6e9f05bfee5b24bf5c79d5782abe3",
+    "coletado_utc": "2026-12-17T22:01:53.492372+00:00"
+  },
+  {
+    "id": "REF-LEG-002",
+    "arquivo": "decreto-12971-2026-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12971.htm",
+    "bytes": 691228,
+    "sha256": "0632c31522db89c4f949277b40b8312334e0365712e9984806c7b75953a89c13",
+    "coletado_utc": "2026-12-17T22:01:56.493212+00:00"
+  },
+  {
+    "id": "REF-LEG-003",
+    "arquivo": "decreto-11400-2023-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11400.htm",
+    "bytes": 1315946,
+    "sha256": "49cd0bac9d2f7cd57db0240b852b4c7c71e9c07b39df61604b6fffec15821640",
+    "coletado_utc": "2026-12-17T22:01:59.461962+00:00"
+  },
+  {
+    "id": "REF-LEG-004",
+    "arquivo": "decreto-11694-2023-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11694.htm",
+    "bytes": 607661,
+    "sha256": "3af20d3f7c63f3726991699283ca5881a8e1f339298d6148870d14493a725a21",
+    "coletado_utc": "2026-12-17T22:02:01.897478+00:00"
+  },
+  {
+    "id": "REF-LEG-005",
+    "arquivo": "decreto-12604-2025-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12604.htm",
+    "bytes": 1185573,
+    "sha256": "250c7fc9df43b85f9fd85c69d816cad7be6ba78793c888b12811f6b7dfa8910a",
+    "coletado_utc": "2026-12-17T22:02:05.034471+00:00"
+  },
+  {
+    "id": "REF-LEG-006",
+    "arquivo": "lei-11326-2006-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11326.htm",
+    "bytes": 21818,
+    "sha256": "05842a7035f5ecd7092fda70047e074bfc1d4c17ee8d0d003e4c9747df944024",
+    "coletado_utc": "2026-12-17T22:02:06.340139+00:00"
+  },
+  {
+    "id": "REF-LEG-007",
+    "arquivo": "lei-12188-2010-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12188.htm",
+    "bytes": 33926,
+    "sha256": "1b4492f08e17091f308a0f51e8aaf001c26ad84f7c86c6306365c35b1b2adc77",
+    "coletado_utc": "2026-12-17T22:02:08.051405+00:00"
+  },
+  {
+    "id": "REF-LEG-008",
+    "arquivo": "decreto-9064-2017-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9064.htm",
+    "bytes": 31702,
+    "sha256": "74066ed5b1c7dca37b3a5698bd3f3f676f0c0e43ee50a2c6897237ab77f2b711",
+    "coletado_utc": "2026-12-17T22:02:09.688995+00:00"
+  },
+  {
+    "id": "REF-LEG-009",
+    "arquivo": "lei-14129-2021-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm",
+    "bytes": 141539,
+    "sha256": "939e892396207e790b18573d59b1904a7081db02dc22b2902812f4f872577da9",
+    "coletado_utc": "2026-12-17T22:02:11.020432+00:00"
+  },
+  {
+    "id": "REF-LEG-010",
+    "arquivo": "decreto-12069-2024-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12069.htm",
+    "bytes": 53556,
+    "sha256": "34756a5275478eb2a6cb7981b9014856838f660171f5ed691ba0482dcedb48cf",
+    "coletado_utc": "2026-12-17T22:02:12.173568+00:00"
+  },
+  {
+    "id": "REF-LEG-011",
+    "arquivo": "decreto-12198-2024-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12198.htm",
+    "bytes": 31738,
+    "sha256": "e165724bb76921ae47807d9195f33823a37d6d30c3ad5561172995131dd49354",
+    "coletado_utc": "2026-12-17T22:02:13.896877+00:00"
+  },
+  {
+    "id": "REF-LEG-012",
+    "arquivo": "decreto-13201-2026-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm",
+    "bytes": 127779,
+    "sha256": "80ec2dd68efd072ceab3bd2d5ba74d961d3c125df39164ea6819a6f2e6aaed7b",
+    "coletado_utc": "2026-12-17T22:02:15.402254+00:00"
+  },
+  {
+    "id": "REF-LEG-013",
+    "arquivo": "decreto-10046-2019-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10046.htm",
+    "bytes": 154845,
+    "sha256": "c5b87e2e47339294eb3224badd9ce710a3ad2bfe2ebd3f7955cdf6900265cb4f",
+    "coletado_utc": "2026-12-17T22:02:17.021414+00:00"
+  },
+  {
+    "id": "REF-LEG-014",
+    "arquivo": "lei-12527-2011-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "bytes": 109489,
+    "sha256": "a98f903f399f7254ca3000a19a6cc09fa462a6f6b9fde1c67c902a69f9d5d3e5",
+    "coletado_utc": "2026-12-17T22:02:18.517837+00:00"
+  },
+  {
+    "id": "REF-LEG-015",
+    "arquivo": "decreto-7724-2012-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7724.htm",
+    "bytes": 249908,
+    "sha256": "bca3d688028a2931be86dde8dacf306cad0706049baaa2756c5158c987ace436",
+    "coletado_utc": "2026-12-17T22:02:20.798827+00:00"
+  },
+  {
+    "id": "REF-LEG-016",
+    "arquivo": "decreto-8777-2016-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm",
+    "bytes": 35568,
+    "sha256": "7da5842795fb2862ff6e9c7eb9c6efdc1ce737ac34671aac79ce41175c0c2e3c",
+    "coletado_utc": "2026-12-17T22:02:22.497702+00:00"
+  },
+  {
+    "id": "REF-LEG-017",
+    "arquivo": "decreto-10160-2019-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10160.htm",
+    "bytes": 35588,
+    "sha256": "5f895ccd5d5511a99038473535af6aec33bdd4013b227a660acfe06aff4567dd",
+    "coletado_utc": "2026-12-17T22:02:23.652763+00:00"
+  },
+  {
+    "id": "REF-LEG-018",
+    "arquivo": "lei-13709-2018-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+    "bytes": 230913,
+    "sha256": "b8f5152d924ead1f57d31573d6f681f0e6415ab47508aa8710448de5c87d3652",
+    "coletado_utc": "2026-12-17T22:02:25.965509+00:00"
+  },
+  {
+    "id": "REF-LEG-019",
+    "status": "falha de coleta nesta execução",
+    "erro": "HTTP Error 403: Forbidden",
+    "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-18-de-16-de-julho-de-2024-572632074",
+    "coletado_utc": "2026-12-17T22:02:27.020252+00:00"
+  },
+  {
+    "id": "REF-LEG-020",
+    "arquivo": "lei-10973-2004-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.973.htm",
+    "bytes": 145858,
+    "sha256": "d813706c80736265561b5d25890818ba656e04e3c4b8f4d6d870a2a86ea8998b",
+    "coletado_utc": "2026-12-17T22:02:28.620871+00:00"
+  },
+  {
+    "id": "REF-LEG-021",
+    "arquivo": "lei-13243-2016-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13243.htm",
+    "bytes": 89918,
+    "sha256": "beee5d71ac3e32d43fae8183a1f613741a75e0b5ffbd97d8406e2b968a05db3f",
+    "coletado_utc": "2026-12-17T22:02:30.250497+00:00"
+  },
+  {
+    "id": "REF-LEG-022",
+    "arquivo": "decreto-9283-2018-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9283.htm",
+    "bytes": 236327,
+    "sha256": "ab96a19e0e366bb174c51f9405e90c21c5933191f9d48172c6c057f5316312eb",
+    "coletado_utc": "2026-12-17T22:02:32.690418+00:00"
+  },
+  {
+    "id": "REF-LEG-023",
+    "arquivo": "lei-13019-2014-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm",
+    "bytes": 371411,
+    "sha256": "14514a76324b6d09a6ead45b2d58eb519fc418af7bf8e9e02503da3844fb81a3",
+    "coletado_utc": "2026-12-17T22:02:34.852597+00:00"
+  },
+  {
+    "id": "REF-LEG-024",
+    "arquivo": "lc-182-2021-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp182.htm",
+    "bytes": 93364,
+    "sha256": "8558288bb82fe58cca58bc6d5fd5522e427fad2eafffa58cf5b2efab7010a685",
+    "coletado_utc": "2026-12-17T22:02:36.307403+00:00"
+  },
+  {
+    "id": "REF-LEG-025",
+    "arquivo": "lei-14133-2021-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "bytes": 648146,
+    "sha256": "37c3c834b7219bd7e11c0b3c3dae551c2b288aa3f3bd24ae2afb6142ed22a034",
+    "coletado_utc": "2026-12-17T22:02:38.730889+00:00"
+  },
+  {
+    "id": "REF-LEG-026",
+    "arquivo": "lei-13303-2016-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+    "bytes": 248652,
+    "sha256": "3eace738c1af9ce2be7495b00558f0d2613e5e361733430c697f88dba4acdf4d",
+    "coletado_utc": "2026-12-17T22:02:40.790963+00:00"
+  },
+  {
+    "id": "REF-LEG-027",
+    "arquivo": "decreto-10426-2020-original.html",
+    "status": "recuperado; revisão de completude pendente",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10426.htm",
+    "bytes": 116006,
+    "sha256": "83c22b43fb556c0d07bd1cc8faf8c091b2f29e47860f234c3fa13630345cfb39",
+    "coletado_utc": "2026-12-17T22:02:42.591760+00:00"
+  }
+]
